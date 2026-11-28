@@ -1,0 +1,26 @@
+[
+  {
+    "file": "1-board-desktop.png",
+    "path": "#/",
+    "viewport": { "width": 1280, "height": 800 },
+    "shows": "The board at 1280x800: all 75 deals with their score, the sale price against the usual price, the verdict chip and the ratio behind it, above them the search box, the sort, store and minimum-discount controls and the category chips."
+  },
+  {
+    "file": "2-deal-desktop.png",
+    "path": "#/deal/ring-2k-battery-doorbell-2026-release-sp-20",
+    "viewport": { "width": 1280, "height": 1024 },
+    "shows": "One deal at 1280x1024: both prices, the verdict with the category norm it was judged against and the meter showing the cut beside that norm, the deal score split into its two halves, and the source and time the price was read."
+  },
+  {
+    "file": "3-board-phone.png",
+    "path": "#/",
+    "viewport": { "width": 390, "height": 844 },
+    "shows": "The same board at 390x844: the controls stacked, the category chips scrolling sideways, one card per deal with the score in the margin."
+  },
+  {
+    "file": "4-deal-phone.png",
+    "path": "#/deal/ring-2k-battery-doorbell-2026-release-sp-20",
+    "viewport": { "width": 390, "height": 844 },
+    "shows": "One deal at 390x844: the score, the product, both prices, the call to the store and the verdict panel below them."
+  }
+]

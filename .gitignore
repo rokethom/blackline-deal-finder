@@ -1,0 +1,11 @@
+# local working files: the make.fun kit's CLI, the wallet keypair, scratch data and build output
+out/
+node_modules/
+makefun-keypair.json
+makefun.mjs
+BRIEF.md
+deals.json
+req.json
+comp.json
+skill-fetched.md
+*.log
